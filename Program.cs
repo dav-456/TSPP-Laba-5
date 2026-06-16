@@ -5,6 +5,7 @@ using System.Collections.Generic;
 namespace DesignPatterns
 {
     // Зміни до лаби 5 
+    // Тест Пул Ріквесту
     // 1. SINGLETON (Менеджер логування)
     public sealed class Logger
     {
